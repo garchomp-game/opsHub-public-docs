@@ -1,0 +1,37 @@
+---
+title: OpsHub ヘルプセンター
+description: OpsHub の使い方をわかりやすく解説します
+template: splash
+hero:
+  tagline: 申請・プロジェクト・工数を一元管理する業務統合プラットフォーム
+  actions:
+    - text: はじめに
+      link: /getting-started/
+      icon: right-arrow
+    - text: クイックスタート
+      link: /getting-started/quick-start/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## 主な機能
+
+<CardGrid stagger>
+  <Card title="ワークフロー" icon="document">
+    経費申請・休暇申請などを作成し、承認者にワンクリックで送信。
+    承認・差戻しの履歴もすべて記録されます。
+  </Card>
+  <Card title="プロジェクト管理" icon="list-format">
+    プロジェクトの作成からタスクのカンバン管理まで。
+    メンバーのアサインや進捗の把握が簡単に行えます。
+  </Card>
+  <Card title="工数管理" icon="seti:clock">
+    週間カレンダー形式で工数を入力。
+    プロジェクト別・メンバー別の集計やCSV出力にも対応しています。
+  </Card>
+  <Card title="テナント管理" icon="setting">
+    マルチテナント対応で、組織ごとにデータを完全に分離。
+    ユーザー招待やロール管理も管理画面から操作できます。
+  </Card>
+</CardGrid>
