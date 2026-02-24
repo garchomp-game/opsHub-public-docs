@@ -14,7 +14,7 @@ import { Steps, Aside } from '@astrojs/starlight/components';
 | 名前 | ユーザー表示名 |
 | メールアドレス | ログインに使用するメアド |
 | ロール | 付与されたロール一覧 |
-| ステータス | 有効 / 無効 |
+| ステータス | 有効 / 招待中 / 無効 |
 | 最終ログイン | 最後にログインした日時 |
 
 ## ユーザーの招待
@@ -48,6 +48,10 @@ import { Steps, Aside } from '@astrojs/starlight/components';
 
 <Aside type="caution">
   最後のテナント管理者からテナント管理者ロールを削除することはできません（組織に最低1名のテナント管理者が必要です）。
+</Aside>
+
+<Aside type="note">
+  IT管理者ロールの付与は **IT管理者のみ** が行えます。テナント管理者にはIT管理者ロールの選択肢は表示されません。
 </Aside>
 
 ## ユーザーの無効化

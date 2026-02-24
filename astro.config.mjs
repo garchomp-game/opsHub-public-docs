@@ -23,6 +23,7 @@ export default defineConfig({
 					items: [
 						{ label: 'OpsHub とは', link: '/getting-started/' },
 						{ label: 'クイックスタート', link: '/getting-started/quick-start/' },
+						{ label: 'ダッシュボード', link: '/getting-started/dashboard/' },
 						{ label: 'ロールと権限', link: '/getting-started/roles/' },
 					],
 				},
@@ -55,6 +56,12 @@ export default defineConfig({
 					items: [
 						{ label: 'テナント管理', link: '/guides/tenant-management/' },
 						{ label: 'ユーザー管理・招待', link: '/guides/user-management/' },
+					],
+				},
+				{
+					label: '経費管理',
+					items: [
+						{ label: '概要', link: '/guides/expenses/' },
 					],
 				},
 				{
